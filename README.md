@@ -1,16 +1,77 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Khalied Mohammed</h1>
 
-<!--
-**khaliedmohammed8taha12-commits/khaliedmohammed8taha12-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Frontend+Developer;Building+Modern+Websites;UI%2FUX+Enthusiast&center=true&width=500&height=50&color=00ADB5">
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="300"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+- 💻 Frontend Developer from Egypt 🇪🇬  
+- 🎯 بحب أبني مواقع حديثة وسريعة  
+- 📚 بتعلم JavaScript بشكل متقدم  
+- 🔥 هدفي أشتغل في شركة Tech كبيرة  
+
+---
+
+## 🛠️ Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github&theme=dark" />
+</p>
+
+---
+
+## 📂 Featured Projects
+
+### 🔹 Smart To-Do App  
+🔗 https://your-live-demo-link.com  
+🔗 https://github.com/ahmedwebdev/smart-todo-app  
+
+---
+
+### 🔹 Portfolio Website  
+🔗 https://your-portfolio-link.com  
+🔗 https://github.com/ahmedwebdev/portfolio  
+
+---
+
+### 🔹 E-commerce UI  
+🔗 https://your-store-demo.com  
+🔗 https://github.com/ahmedwebdev/ecommerce-ui  
+
+---
+
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ahmedwebdev&show_icons=true&theme=tokyonight&title_color=00ADB5" />
+</p>
+
+---
+
+## 🔥 Streak Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ahmedwebdev&theme=tokyonight&ring=00ADB5" />
+</p>
+
+---
+
+## 🌍 Connect With Me
+<p align="center">
+  <a href="https://linkedin.com/in/khaliedmohammed">
+    <img src="https://img.shields.io/badge/LinkedIn-00ADB5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:khaliedmohammed9taha12@gmail.com">
+    <img src="https://img.shields.io/badge/Email-00ADB5?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 👀 Profile Views
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ahmedwebdev&label=Profile%20views&color=00ADB5&style=flat" />
+</p>
